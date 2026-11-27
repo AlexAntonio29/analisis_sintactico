@@ -1,0 +1,20 @@
+script {
+
+    p: true;
+    >> q;
+    r: q ? p : not p;
+    s: p and q;
+    t: p or q;
+    u: (p and not q) and not (p = q);
+    resultado: not (p and q) or (r != s);
+
+    >> a;
+    >> b;
+
+    c: a and b;
+    d: not (a or b) -> c;
+
+    << p;
+    << resultado;
+    << d;
+}

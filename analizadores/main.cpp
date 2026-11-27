@@ -7,7 +7,7 @@ using namespace std;
 
 int main(int argc, const char * argv[]){
 
-    yyin = fopen("prueba.txt", "r");
+    yyin = fopen("prueba.plang", "r");
 
     if(yyparse()== 0 ) cout << "OK\n";
     else cout << "Mal\n";

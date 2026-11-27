@@ -8,13 +8,14 @@
 op [-+*/();]
 num 0|[1-9][0-9]*
 wsp [\t]
+id [a-z][_a-z0-9]*'*
 nl \n
 %%
 {wsp} ;
-{num} return _num;
 {op} return *yytext;
 {nl} linea++;
        return -1;
+{id} return _id;
 
 <<EOF>> return 0;
 %%

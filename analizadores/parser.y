@@ -8,28 +8,88 @@
     extern int linea;
 %}
 
-%token _num
+%token _id
 
 %%
 
-lexp: exp ';' | lexp exp ';';
+/*Fila s*/
+s: _id '{' stseq '}' ;
 
-exp: exp '+' term ;
-exp: exp '-' term ;
-exp: term ;
 
-term: 
-      
-      term '*' fact  
-    | term '/' fact 
-    | fact
+/*Fila stseq*/
+stseq: 
+    st stseq
+    | /* lambda */
     ;
+
+
+/*Fila st*/
+st: 
+    naming
+    | input
+    | output
+    ;
+
+
+/*Fila naming*/
+
+naming:
+    _id ':' exp ';'
+    ;
+
+
+/*input*/
+input:
+    ">>" _id ';'
+    ;
+
+/*output*/
+output:
+    "<<" exp ';'
+    ;
+
+/*exp*/
+exp:
+    argue '?' exp ':' exp
+    | argue
+    ;
+
+/*argue*/
+argue:
+    prop "->" prop
+    | prop
+    ;
+
+/*prop*/
+prop:
+    prop "or" clause
+    |  clause 
+    ;   
+
+/*clause*/
+clause:
+    clause "and" equiv
+    | equiv
+    ;
+
+/*equiv*/
+equiv:
+    atom '=' atom
+    | atom "!=" atom
+    | atom
+    ;
+
+/*atom*/
+atom:
+    "not" atom
+    | '(' exp ')' 
+    | "false" 
+    | "true"
+    | _id
+    ;
+
  
-fact: 
-    '('exp ')' 
-    | '-' fact  
-    | _num
-    ;
+
 
 
 %%
