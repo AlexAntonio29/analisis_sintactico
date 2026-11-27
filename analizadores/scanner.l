@@ -24,7 +24,8 @@ nl \n
 %%
 {wsp} ;
 {op} return *yytext;
-{nl} {linea++;}
+{nl} linea++;
+       return -1;
 {input} return _input;
 {output} return _output;
 {select} return _select;

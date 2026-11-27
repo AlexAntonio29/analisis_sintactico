@@ -352,8 +352,8 @@ static void yynoreturn yy_fatal_error ( const char* msg  );
 	(yy_hold_char) = *yy_cp; \
 	*yy_cp = '\0'; \
 	(yy_c_buf_p) = yy_cp;
-#define YY_NUM_RULES 16
-#define YY_END_OF_BUFFER 17
+#define YY_NUM_RULES 17
+#define YY_END_OF_BUFFER 18
 /* This struct is not used in this scanner,
    but its presence is necessary. */
 struct yy_trans_info
@@ -361,12 +361,13 @@ struct yy_trans_info
 	flex_int32_t yy_verify;
 	flex_int32_t yy_nxt;
 	};
-static const flex_int16_t yy_accept[40] =
+static const flex_int16_t yy_accept[46] =
     {   0,
-        0,    0,   17,   16,    1,    3,   16,    2,    2,   16,
-       10,   16,    2,   15,   15,   15,   15,   15,   15,   11,
-        7,    5,    4,    6,   15,   15,   15,   15,   15,    8,
-       15,    9,   15,   12,   15,   15,   13,   14,    0
+        0,    0,   18,   17,    1,    3,   17,    2,    2,   17,
+       11,   17,    2,   16,   16,   16,   16,   16,   16,   16,
+       12,    8,    6,    5,    7,   16,   16,   16,   16,   16,
+        9,   16,   16,   10,   16,   13,   16,   16,   16,   16,
+       14,   15,   16,    4,    0
     } ;
 
 static const YY_CHAR yy_ec[256] =
@@ -408,46 +409,54 @@ static const YY_CHAR yy_meta[26] =
         2,    2,    2,    2,    2
     } ;
 
-static const flex_int16_t yy_base[41] =
+static const flex_int16_t yy_base[47] =
     {   0,
-        0,    0,   64,   65,   65,   65,   52,   65,   50,   51,
-       65,   48,   50,   21,   53,   22,   23,   24,   25,   65,
-       65,   65,   65,   65,   52,   51,   26,   29,   27,   49,
-       28,   44,   32,   40,   33,   35,   38,   34,   65,   33
+        0,    0,   75,   76,   76,   76,   63,   76,   61,   62,
+       76,   59,   61,   21,   64,   22,   23,   24,   25,   26,
+       76,   76,   76,   76,   76,   63,   62,   27,   28,   29,
+       61,   30,   32,   59,   33,   58,   34,   35,   44,   40,
+       55,   53,   45,   50,   76,   49
     } ;
 
-static const flex_int16_t yy_def[41] =
+static const flex_int16_t yy_def[47] =
     {   0,
-       39,    1,   39,   39,   39,   39,   39,   39,   39,   39,
-       39,   39,   39,   40,   40,   40,   40,   40,   40,   39,
-       39,   39,   39,   39,   39,   40,   40,   40,   40,   40,
-       40,   40,   40,   40,   40,   40,   40,   40,    0,   39
+       45,    1,   45,   45,   45,   45,   45,   45,   45,   45,
+       45,   45,   45,   46,   46,   46,   46,   46,   46,   46,
+       45,   45,   45,   45,   45,   45,   46,   46,   46,   46,
+       46,   46,   46,   46,   46,   46,   46,   46,   46,   46,
+       46,   46,   46,   46,    0,   45
     } ;
 
-static const flex_int16_t yy_nxt[91] =
+static const flex_int16_t yy_nxt[102] =
     {   0,
         4,    5,    6,    7,    4,    8,    9,    4,    8,   10,
        11,   12,   13,   14,   15,   15,   15,   16,   15,   17,
-       18,   15,   15,   19,   15,   25,   25,   25,   25,   25,
-       25,   25,   25,   25,   26,   28,   25,   25,   25,   25,
-       27,   32,   25,   29,   25,   30,   31,   33,   25,   37,
-       34,   38,   35,   25,   36,   25,   25,   25,   24,   23,
-       22,   21,   20,   39,    3,   39,   39,   39,   39,   39,
-       39,   39,   39,   39,   39,   39,   39,   39,   39,   39,
-       39,   39,   39,   39,   39,   39,   39,   39,   39,   39
+       18,   19,   15,   20,   15,   26,   26,   26,   26,   26,
+       26,   26,   26,   26,   26,   29,   26,   26,   26,   26,
+       28,   32,   34,   30,   26,   31,   35,   33,   26,   26,
+       27,   41,   36,   37,   26,   39,   38,   26,   40,   26,
+       42,   43,   26,   26,   44,   26,   26,   26,   26,   25,
+       24,   23,   22,   21,   45,    3,   45,   45,   45,   45,
+       45,   45,   45,   45,   45,   45,   45,   45,   45,   45,
+       45,   45,   45,   45,   45,   45,   45,   45,   45,   45,
+
+       45
     } ;
 
-static const flex_int16_t yy_chk[91] =
+static const flex_int16_t yy_chk[102] =
     {   0,
         1,    1,    1,    1,    1,    1,    1,    1,    1,    1,
         1,    1,    1,    1,    1,    1,    1,    1,    1,    1,
         1,    1,    1,    1,    1,   14,   16,   17,   18,   19,
-       27,   29,   31,   28,   40,   16,   33,   35,   38,   36,
-       14,   27,   37,   17,   34,   18,   19,   28,   32,   35,
-       29,   36,   31,   30,   33,   26,   25,   15,   13,   12,
-       10,    9,    7,    3,   39,   39,   39,   39,   39,   39,
-       39,   39,   39,   39,   39,   39,   39,   39,   39,   39,
-       39,   39,   39,   39,   39,   39,   39,   39,   39,   39
+       20,   28,   29,   30,   32,   16,   33,   35,   37,   38,
+       14,   19,   28,   17,   40,   18,   29,   20,   39,   43,
+       46,   38,   30,   32,   44,   35,   33,   42,   37,   41,
+       39,   40,   36,   34,   43,   31,   27,   26,   15,   13,
+       12,   10,    9,    7,    3,   45,   45,   45,   45,   45,
+       45,   45,   45,   45,   45,   45,   45,   45,   45,   45,
+       45,   45,   45,   45,   45,   45,   45,   45,   45,   45,
+
+       45
     } ;
 
 static yy_state_type yy_last_accepting_state;
@@ -470,8 +479,8 @@ char *yytext;
     #include "parser.hpp"
 
     int linea = 1;
-#line 473 "scanner.cpp"
-#line 474 "scanner.cpp"
+#line 482 "scanner.cpp"
+#line 483 "scanner.cpp"
 
 #define INITIAL 0
 
@@ -690,7 +699,7 @@ YY_DECL
 	{
 #line 24 "scanner.l"
 
-#line 693 "scanner.cpp"
+#line 702 "scanner.cpp"
 
 	while ( /*CONSTCOND*/1 )		/* loops until end-of-file is reached */
 		{
@@ -717,13 +726,13 @@ yy_match:
 			while ( yy_chk[yy_base[yy_current_state] + yy_c] != yy_current_state )
 				{
 				yy_current_state = (int) yy_def[yy_current_state];
-				if ( yy_current_state >= 40 )
+				if ( yy_current_state >= 46 )
 					yy_c = yy_meta[yy_c];
 				}
 			yy_current_state = yy_nxt[yy_base[yy_current_state] + yy_c];
 			++yy_cp;
 			}
-		while ( yy_base[yy_current_state] != 65 );
+		while ( yy_base[yy_current_state] != 76 );
 
 yy_find_action:
 		yy_act = yy_accept[yy_current_state];
@@ -761,78 +770,83 @@ case 3:
 /* rule 3 can match eol */
 YY_RULE_SETUP
 #line 27 "scanner.l"
-{linea++;}
+linea++;
 	YY_BREAK
 case 4:
 YY_RULE_SETUP
 #line 28 "scanner.l"
-return _input;
+-1;
 	YY_BREAK
 case 5:
 YY_RULE_SETUP
 #line 29 "scanner.l"
-return _output;
+return _input;
 	YY_BREAK
 case 6:
 YY_RULE_SETUP
 #line 30 "scanner.l"
-return _select;
+return _output;
 	YY_BREAK
 case 7:
 YY_RULE_SETUP
 #line 31 "scanner.l"
-return _impl;
+return _select;
 	YY_BREAK
 case 8:
 YY_RULE_SETUP
 #line 32 "scanner.l"
-return _or;
+return _impl;
 	YY_BREAK
 case 9:
 YY_RULE_SETUP
 #line 33 "scanner.l"
-return _and;
+return _or;
 	YY_BREAK
 case 10:
 YY_RULE_SETUP
 #line 34 "scanner.l"
-return _igual;
+return _and;
 	YY_BREAK
 case 11:
 YY_RULE_SETUP
 #line 35 "scanner.l"
-return _desigual;
+return _igual;
 	YY_BREAK
 case 12:
 YY_RULE_SETUP
 #line 36 "scanner.l"
-return _not;
+return _desigual;
 	YY_BREAK
 case 13:
 YY_RULE_SETUP
 #line 37 "scanner.l"
-return _true;
+return _not;
 	YY_BREAK
 case 14:
 YY_RULE_SETUP
 #line 38 "scanner.l"
-return _false;
+return _true;
 	YY_BREAK
 case 15:
 YY_RULE_SETUP
 #line 39 "scanner.l"
-return _id;
-	YY_BREAK
-case YY_STATE_EOF(INITIAL):
-#line 43 "scanner.l"
-return 0;
+return _false;
 	YY_BREAK
 case 16:
 YY_RULE_SETUP
+#line 40 "scanner.l"
+return _id;
+	YY_BREAK
+case YY_STATE_EOF(INITIAL):
 #line 44 "scanner.l"
+return 0;
+	YY_BREAK
+case 17:
+YY_RULE_SETUP
+#line 45 "scanner.l"
 ECHO;
 	YY_BREAK
-#line 835 "scanner.cpp"
+#line 849 "scanner.cpp"
 
 	case YY_END_OF_BUFFER:
 		{
@@ -1127,7 +1141,7 @@ static int yy_get_next_buffer (void)
 		while ( yy_chk[yy_base[yy_current_state] + yy_c] != yy_current_state )
 			{
 			yy_current_state = (int) yy_def[yy_current_state];
-			if ( yy_current_state >= 40 )
+			if ( yy_current_state >= 46 )
 				yy_c = yy_meta[yy_c];
 			}
 		yy_current_state = yy_nxt[yy_base[yy_current_state] + yy_c];
@@ -1155,11 +1169,11 @@ static int yy_get_next_buffer (void)
 	while ( yy_chk[yy_base[yy_current_state] + yy_c] != yy_current_state )
 		{
 		yy_current_state = (int) yy_def[yy_current_state];
-		if ( yy_current_state >= 40 )
+		if ( yy_current_state >= 46 )
 			yy_c = yy_meta[yy_c];
 		}
 	yy_current_state = yy_nxt[yy_base[yy_current_state] + yy_c];
-	yy_is_jam = (yy_current_state == 39);
+	yy_is_jam = (yy_current_state == 45);
 
 		return yy_is_jam ? 0 : yy_current_state;
 }
@@ -1835,7 +1849,7 @@ void yyfree (void * ptr )
 
 #define YYTABLES_NAME "yytables"
 
-#line 44 "scanner.l"
+#line 45 "scanner.l"
 
 
 int yywrap(){return 1;}
