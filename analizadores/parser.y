@@ -9,11 +9,14 @@
 %}
 
 %token _id
+%token _input _output _select _impl _or _and _igual _desigual _not _true _false
 
 %%
 
 /*Fila s*/
-s: _id '{' stseq '}' ;
+s: 
+    _id '{' stseq '}' 
+    ;
 
 
 /*Fila stseq*/
@@ -40,12 +43,12 @@ naming:
 
 /*input*/
 input:
-    ">>" _id ';'
+    _input _id ';'
     ;
 
 /*output*/
 output:
-    "<<" exp ';'
+    _output exp ';'
     ;
 
 /*exp*/
@@ -56,35 +59,35 @@ exp:
 
 /*argue*/
 argue:
-    prop "->" prop
+    prop _impl prop
     | prop
     ;
 
 /*prop*/
 prop:
-    prop "or" clause
+    prop _or clause
     |  clause 
     ;   
 
 /*clause*/
 clause:
-    clause "and" equiv
+    clause _and equiv
     | equiv
     ;
 
 /*equiv*/
 equiv:
-    atom '=' atom
-    | atom "!=" atom
+    atom _igual atom
+    | atom _desigual atom
     | atom
     ;
 
 /*atom*/
 atom:
-    "not" atom
+    _not atom
     | '(' exp ')' 
-    | "false" 
-    | "true"
+    | _false
+    | _true
     | _id
     ;
 

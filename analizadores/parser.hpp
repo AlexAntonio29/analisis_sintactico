@@ -54,7 +54,18 @@ extern int yydebug;
     YYEOF = 0,                     /* "end of file"  */
     YYerror = 256,                 /* error  */
     YYUNDEF = 257,                 /* "invalid token"  */
-    _id = 258                      /* _id  */
+    _id = 258,                     /* _id  */
+    _input = 259,                  /* _input  */
+    _output = 260,                 /* _output  */
+    _select = 261,                 /* _select  */
+    _impl = 262,                   /* _impl  */
+    _or = 263,                     /* _or  */
+    _and = 264,                    /* _and  */
+    _igual = 265,                  /* _igual  */
+    _desigual = 266,               /* _desigual  */
+    _not = 267,                    /* _not  */
+    _true = 268,                   /* _true  */
+    _false = 269                   /* _false  */
   };
   typedef enum yytokentype yytoken_kind_t;
 #endif
